@@ -26,14 +26,6 @@ window.DEFAULT_GAMES = [
     blurb: "Find the themed words in the grid."
   },
   {
-    id: "mini",
-    name: "The Mini",
-    emoji: "✏️",
-    category: "words",
-    url: "https://www.nytimes.com/crosswords/game/mini",
-    blurb: "A bite-sized crossword."
-  },
-  {
     id: "quordle",
     name: "Quordle",
     emoji: "🔢",
