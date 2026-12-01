@@ -1,0 +1,6 @@
+# The message shown in the speech bubble at the top of the app.
+# Write your message below these # lines. Lines starting with # are ignored.
+# Leave it empty to hide the bubble.
+# Edit this file on GitHub (pencil icon) and commit; the site updates in about a minute.
+
+Good morning, genius ☀️

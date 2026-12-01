@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>I Am A Nerd · Daily Games</title>
+    <meta name="description" content="My daily puzzle hub." />
+    <meta name="theme-color" content="#fff7e8" />
+
+    <!-- Home-screen app (iPhone) -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Nerd" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤓</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="blobs" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <header class="hero">
+      <h1><span class="wiggle">🤓</span> I Am A Nerd</h1>
+      <p class="tagline">Natalie's secret game app 🤫</p>
+      <p class="date" id="today"></p>
+      <p class="note" id="note" hidden></p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num" id="done-count">0/0</div>
+          <div class="stat-label">done today</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num"><span id="streak">0</span> 🔥</div>
+          <div class="stat-label">day streak</div>
+        </div>
+      </div>
+
+      <div
+        class="progress"
+        role="progressbar"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        id="progress"
+      >
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </header>
+
+    <nav class="toolbar">
+      <div class="filters" id="filters"></div>
+    </nav>
+
+    <main>
+      <ul class="grid" id="grid"></ul>
+    </main>
+
+    <footer>
+      Made for Natalie Bardin's game addition. I LOVE YOU - Kerrick. To request
+      more games, contact Kerrick Cavanaugh.
+    </footer>
+
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+    <script src="games.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
