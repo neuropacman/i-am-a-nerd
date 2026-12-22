@@ -46,7 +46,7 @@ window.DEFAULT_GAMES = [
     name: "Contexto",
     emoji: "🧠",
     category: "words",
-    url: "https://contexto.me/",
+    url: "https://contexto.me/en/daily",
     blurb: "Find the secret word by meaning."
   },
   {
